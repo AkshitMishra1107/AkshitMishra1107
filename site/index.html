@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Akshit Mishra's engineering portfolio and interactive SQLite lab.">
+  <meta name="theme-color" content="#211b45">
+  <title>Akshit Mishra | Projects &amp; SQL Lab</title>
+  <link rel="icon" href="./assets/dolphin.webp" type="image/webp">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar shell">
+    <a class="nameplate" href="#main" aria-label="Akshit Mishra, home"><span aria-hidden="true">AM</span> Akshit Mishra</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#sql-lab">SQL lab</a>
+      <a href="https://github.com/AkshitMishra1107">GitHub</a>
+    </nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <h1 id="intro">Data engineering<br>&amp; analytics</h1>
+        <p>I’m Akshit Mishra. I build data pipelines, quality checks, and dashboards that make their inputs and results easy to verify.</p>
+        <div class="hero-links">
+          <a class="button primary" href="#sql-lab">Try the SQL lab</a>
+          <a class="button secondary" href="#projects">Explore projects</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="./assets/dolphin.webp" alt="" width="1190" height="793" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">Selected projects</h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="data" aria-pressed="false">Data</button>
+          <button type="button" data-filter="cloud" aria-pressed="false">Cloud</button>
+          <button type="button" data-filter="systems" aria-pressed="false">Systems</button>
+        </div>
+      </div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <div class="projects-grid">
+        <article class="project flagship" data-categories="data cloud">
+          <div class="project-body">
+            <p class="project-type">Data quality &amp; analytics</p>
+            <h3>NAVGuard</h3>
+            <p>A data platform for Indian mutual fund NAVs with validation, incident tracking, and a Power BI report.</p>
+            <ul class="proof" aria-label="Verified results">
+              <li><strong>42</strong><span>documented quality rules</span></li>
+              <li><strong>50,000</strong><span>synthetic schemes benchmarked</span></li>
+            </ul>
+            <details>
+              <summary>How it was verified</summary>
+              <p>DuckDB and AWS Athena matched across 15 dbt models. A separate parser check handled 14,464 rows from one official AMFI response. The public catalog uses fictional data.</p>
+            </details>
+            <div class="project-links">
+              <a href="https://akshitmishra1107.github.io/navguard/">Live catalog</a>
+              <a href="https://github.com/AkshitMishra1107/navguard/releases/tag/v0.1.1">Power BI report</a>
+              <a href="https://github.com/AkshitMishra1107/navguard">NAVGuard code</a>
+            </div>
+          </div>
+          <div class="nav-preview" aria-label="NAVGuard pipeline, from captured file to reporting">
+            <div class="pipeline-step"><span class="step-mark" aria-hidden="true"></span><span>Capture and replay</span></div>
+            <div class="pipeline-step"><span class="step-mark" aria-hidden="true"></span><span>Validate NAV records</span></div>
+            <div class="pipeline-step"><span class="step-mark" aria-hidden="true"></span><span>Model in DuckDB and Athena</span></div>
+            <div class="pipeline-step"><span class="step-mark" aria-hidden="true"></span><span>Publish catalog and reports</span></div>
+          </div>
+        </article>
+
+        <article class="project" data-categories="data">
+          <p class="project-type">Product analytics</p>
+          <h3>Ecomlytics</h3>
+          <p>A full-stack e-commerce analytics dashboard for revenue, orders, customer activity, and product performance.</p>
+          <details>
+            <summary>What to explore</summary>
+            <p>The dashboard breaks down orders by status and lets users inspect performance at the product variant level.</p>
+          </details>
+          <div class="project-links"><a href="https://github.com/AkshitMishra1107/Ecomlytics">Ecomlytics code</a></div>
+        </article>
+
+        <article class="project" data-categories="systems">
+          <p class="project-type">Operating systems</p>
+          <h3>xv6 Plus</h3>
+          <p>A RISC-V xv6 extension with copy-on-write fork, disk paging, kernel threads, and futex synchronization.</p>
+          <details>
+            <summary>What to explore</summary>
+            <p>The validation compares the extended kernel with the eager-allocation baseline and includes guest screenshots and benchmark output.</p>
+            <img class="evidence-image" src="./assets/xv6-validation.webp" alt="xv6 guest console output from the project's validation suite" width="623" height="600" loading="lazy">
+          </details>
+          <div class="project-links">
+            <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus">xv6 Plus code</a>
+            <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation results</a>
+          </div>
+        </article>
+
+        <article class="project" data-categories="cloud systems">
+          <p class="project-type">Cloud application</p>
+          <h3>Smart Temple AWS</h3>
+          <p>A booking and entry system for temple visits, with group capacity checks, QR passes, and staff check-in.</p>
+          <details>
+            <summary>What to explore</summary>
+            <p>The booking flow counts people per reservation and checks capacity at confirmation. The entry flow guards against reuse of cancelled or checked-in passes.</p>
+          </details>
+          <div class="project-links"><a href="https://github.com/AkshitMishra1107/smart-temple-aws">Smart Temple code</a></div>
+        </article>
+
+        <article class="project" data-categories="systems">
+          <p class="project-type">Full-stack application</p>
+          <h3>FoodBridge</h3>
+          <p>A Node.js application that helps donors, NGOs, and volunteers coordinate surplus food redistribution.</p>
+          <details>
+            <summary>What to explore</summary>
+            <p>The matching rules weigh expiry, distance, capacity, and storage conditions. NGOs accept a match before donors confirm their contributions.</p>
+          </details>
+          <div class="project-links"><a href="https://github.com/AkshitMishra1107/FoodBridge">FoodBridge code</a></div>
+        </article>
+
+        <article class="project" data-categories="data cloud">
+          <p class="project-type">AWS ETL</p>
+          <h3>YouTube Trending Pipeline</h3>
+          <p>A tutorial-based AWS pipeline that cleans and joins YouTube trending data with S3, Glue, Lambda, and Athena.</p>
+          <details>
+            <summary>What to explore</summary>
+            <p>The documented run produced 120,746 cleaned observations across Canada, Great Britain, and the United States.</p>
+          </details>
+          <div class="project-links"><a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis">YouTube ETL code</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="sql-lab" class="section lab-section" aria-labelledby="sql-heading">
+      <div class="lab-heading">
+        <h2 id="sql-heading">SQL Dolphin Lab</h2>
+        <p>Run real SQLite queries over a small fictional mutual-fund dataset. Pick a starter query, then edit it to explore.</p>
+      </div>
+      <div class="lab-layout">
+        <aside class="lab-help" aria-labelledby="starters-heading">
+          <h3 id="starters-heading">Starter queries</h3>
+          <div class="examples" role="group" aria-label="Starter queries">
+            <button type="button" data-example="stale" aria-pressed="true">Find stale NAVs</button>
+            <button type="button" data-example="categories" aria-pressed="false">Compare fund categories</button>
+            <button type="button" data-example="checks" aria-pressed="false">Summarize failed checks</button>
+          </div>
+          <details class="schema">
+            <summary>Sample database schema</summary>
+            <dl>
+              <dt>funds</dt><dd>fund_id, fund_name, category</dd>
+              <dt>nav_history</dt><dd>fund_id, as_of, nav</dd>
+              <dt>quality_checks</dt><dd>fund_id, checked_on, rule, severity, outcome</dd>
+            </dl>
+          </details>
+          <p class="privacy">The database and queries stay in this browser.</p>
+        </aside>
+
+        <div class="workspace">
+          <form id="query-form" class="editor">
+            <div class="editor-bar">
+              <label for="query">SQL query</label>
+              <button class="button run" id="run-query" type="submit" disabled>Run query</button>
+            </div>
+            <textarea id="query" name="query" rows="9" maxlength="4000" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="query-description shortcut"></textarea>
+            <p id="shortcut" class="shortcut"><kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>Enter</kbd> to run</p>
+          </form>
+          <div class="output">
+            <p id="query-description" class="query-description"></p>
+            <p id="query-status" role="status" class="query-status">Loading SQLite…</p>
+            <div id="results"></div>
+          </div>
+        </div>
+      </div>
+      <noscript><p>Enable JavaScript to run queries in the browser.</p></noscript>
+    </section>
+  </main>
+  <footer class="footer shell">
+    <p>Akshit Mishra</p>
+    <a href="https://github.com/AkshitMishra1107">GitHub profile</a>
+  </footer>
+</body>
+</html>

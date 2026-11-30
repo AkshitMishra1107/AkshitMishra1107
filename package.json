@@ -1,0 +1,12 @@
+{
+  "name": "akshit-mishra-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "sql.js": "1.17.0"
+  }
+}
