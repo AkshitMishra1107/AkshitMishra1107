@@ -6,9 +6,10 @@
   <meta name="description" content="Akshit Mishra's engineering portfolio and interactive SQLite lab.">
   <meta name="theme-color" content="#211b45">
   <title>Akshit Mishra | Projects &amp; SQL Lab</title>
-  <link rel="icon" href="./assets/dolphin.webp" type="image/webp">
+  <link rel="icon" href="./assets/dolphin-still.webp" type="image/webp">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
+  <script type="module" src="./dolphin.mjs"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -30,8 +31,19 @@
           <a class="button secondary" href="#projects">Explore projects</a>
         </div>
       </div>
-      <div class="hero-art">
-        <img src="./assets/dolphin.webp" alt="" width="1190" height="793" fetchpriority="high">
+      <div class="hero-art" id="dolphin">
+        <div class="water-surface">
+          <img src="./assets/dolphin-still.webp" alt="" width="720" height="340">
+          <canvas aria-hidden="true" hidden></canvas>
+        </div>
+        <div class="water-controls" hidden>
+          <p>Tap or click the water to call the dolphin.</p>
+          <div class="water-actions" role="group" aria-label="Dolphin controls">
+            <button type="button" id="call-dolphin">Call dolphin</button>
+            <button type="button" id="toggle-motion">Pause motion</button>
+          </div>
+          <p class="sr-only" id="dolphin-status" role="status"></p>
+        </div>
       </div>
     </section>
 

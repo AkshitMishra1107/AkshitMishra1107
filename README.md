@@ -4,7 +4,7 @@
 
 I build data pipelines, quality checks, and dashboards with Python, SQL, dbt, AWS, and Power BI.
 
-<a href="https://akshitmishra1107.github.io/AkshitMishra1107/#sql-lab"><img src="site/assets/dolphin.webp" alt="An illustrated blue dolphin. Open the SQL Dolphin Lab." width="480"></a>
+<a href="https://akshitmishra1107.github.io/AkshitMishra1107/#dolphin"><picture><source media="(prefers-reduced-motion: reduce)" srcset="site/assets/dolphin-still.webp"><img src="site/assets/dolphin-swim.gif" alt="A blue dolphin swims toward a signal in the water. Open the interactive dolphin." width="540"></picture></a>
 
 **[Explore my projects](https://akshitmishra1107.github.io/AkshitMishra1107/#projects)** · **[Run a query in the SQL Dolphin Lab](https://akshitmishra1107.github.io/AkshitMishra1107/#sql-lab)**
 
