@@ -4,9 +4,16 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test"
+    "test": "node --test tests/lab.test.mjs",
+    "test:browser": "playwright test",
+    "render:dolphin": "node scripts/render-dolphin.mjs"
   },
   "dependencies": {
     "sql.js": "1.17.0"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@playwright/test": "1.65.1",
+    "gifenc": "1.0.3"
   }
 }
