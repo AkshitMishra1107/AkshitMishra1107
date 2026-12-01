@@ -6,9 +6,9 @@ I build data pipelines, quality checks, and dashboards with results you can veri
 
 <a href="https://akshitmishra1107.github.io/AkshitMishra1107/#dolphin">
   <picture>
-    <source media="(max-width: 600px)" srcset="site/assets/github-overview-compact.svg">
+    <source media="(max-width: 960px)" srcset="site/assets/github-overview-compact.svg">
     <source media="(prefers-reduced-motion: reduce)" srcset="site/assets/github-overview-still.svg">
-    <img src="site/assets/github-overview.svg" alt="A dolphin swims above a mint-green GitHub contribution heatmap and a bar chart of project languages. Open the interactive dolphin." width="840">
+    <img src="site/assets/github-overview.svg" alt="A dolphin swims above a mint-green GitHub contribution heatmap and a bar chart of project languages. Open the interactive dolphin.">
   </picture>
 </a>
 
