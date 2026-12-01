@@ -33,7 +33,7 @@ GitHub’s primary languages across the six public portfolio repositories sample
 
 | Project | Highlights |
 | --- | --- |
-| **[Checkout Compass](https://github.com/AkshitMishra1107/ecommerce-funnel-analysis)** | An ordered GA4 purchase funnel with checkout drop-off by device and channel, plus modeled revenue recovery. [Live dashboard](https://akshitmishra1107.github.io/ecommerce-funnel-analysis/) |
+| **[Checkout Compass](https://github.com/AkshitMishra1107/ecommerce-funnel-analysis)** | **834,387 observed GA4 funnel events** across 92 days of Google Merchandise Store data. Compares checkout drop-off by device and acquisition channel. [Live dashboard](https://akshitmishra1107.github.io/ecommerce-funnel-analysis/) |
 | **[NAVGuard](https://github.com/AkshitMishra1107/navguard)** | **42 documented quality rules** for mutual fund NAVs and parity across 15 DuckDB and Athena models. [Catalog](https://akshitmishra1107.github.io/navguard/) · [Power BI](https://github.com/AkshitMishra1107/navguard/releases/tag/v0.1.1) · [Evidence](https://github.com/AkshitMishra1107/navguard/blob/main/docs/evidence-ledger.md) |
 | **[xv6 Plus](https://github.com/AkshitMishra1107/os_project_xv6_plus)** | Copy-on-write fork, disk paging, and kernel threads on RISC-V. [Validation results](https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade) |
 | **[YouTube Trending Pipeline](https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis)** | A tutorial-based AWS ETL build that produced **120,746 cleaned observations** queryable in Athena. |
