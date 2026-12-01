@@ -134,6 +134,7 @@ h2 { font-size: clamp(2.25rem, 4.1vw, 3.35rem); font-weight: 400; letter-spacing
 .filters button[aria-pressed="true"] { color: var(--white); background: var(--accent); border-color: var(--accent); }
 
 .projects-grid { display: grid; gap: 14px; grid-template-columns: repeat(6, minmax(0, 1fr)); }
+.more-projects-heading { margin: 32px 0 14px; }
 .project {
   grid-column: span 2;
   display: flex;
@@ -169,7 +170,7 @@ details p { padding: 8px 0 2px; }
 .proof li { display: grid; gap: 3px; line-height: 1.15; }
 .proof li strong { color: var(--accent); font-size: 1.45rem; font-variant-numeric: tabular-nums; }
 .proof li span { color: var(--muted); font-size: 0.875rem; }
-.nav-preview {
+.flow-preview {
   display: grid;
   align-content: center;
   min-width: 0;
