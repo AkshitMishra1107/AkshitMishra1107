@@ -6,4 +6,4 @@ Use Node.js 22 or newer. Run `npm ci`, `npm test`, and `npm run build`. Serve `d
 
 The SQL lab uses a fictional dataset created in memory by `site/lab-data.mjs`. Keep real NAV data and credentials out of the site. The build includes the pinned sql.js browser runtime and its license.
 
-`npm run render:dolphin` recreates the GitHub animation and still fallback from the same scene used by the webpage. To run the interaction checks after building, install Chromium with `npm exec -- playwright install chromium` and run `npm run test:browser`.
+`node scripts/render-profile.mjs` regenerates the four terminal card images used by the GitHub README. `npm run render:dolphin` recreates the portfolio’s dolphin illustration assets. To run the interaction checks after building, install Chromium with `npm exec -- playwright install chromium` and run `npm run test:browser`.
