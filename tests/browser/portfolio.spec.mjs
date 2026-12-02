@@ -23,16 +23,16 @@ test('the dolphin swims, pauses, and responds to keyboard and pointer controls',
   expect(await capture(canvas)).not.toBe(called);
 });
 
-test('phone layout respects reduced motion and the SQL lab still returns results', async ({ page }) => {
+test('phone layout respects reduced motion and filters projects', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 812 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
   await expect(page.getByRole('button', { name: 'Resume motion' })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
 
-  await page.getByRole('link', { name: 'Try the SQL lab' }).click();
-  await expect(page.getByRole('cell', { name: 'Linden Bond Fund' })).toBeVisible();
-  await page.getByRole('textbox', { name: 'SQL query' }).fill('SELECT COUNT(*) AS funds FROM funds;');
-  await page.getByRole('button', { name: 'Run query' }).click();
-  await expect(page.getByRole('cell', { name: '6', exact: true })).toBeVisible();
+  await page.getByRole('link', { name: 'Explore projects' }).click();
+  await page.getByRole('button', { name: 'Data', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Checkout Compass' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'xv6 Plus' })).toBeHidden();
+  await expect(page.locator('#filter-status')).toHaveText('4 projects shown.');
 });
