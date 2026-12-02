@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170" role="img" aria-label="Open to data analyst and business analyst internships">
+<defs><clipPath id="c"><rect width="1000" height="170" rx="20" /></clipPath>
+<style>.w1{animation:m 14s linear infinite}.w2{animation:m 22s linear infinite reverse}@keyframes m{to{transform:translateX(-500px)}}
+@media (prefers-reduced-motion:reduce){.w1,.w2{animation:none}}</style></defs>
+<g clip-path="url(#c)"><rect width="1000" height="170" fill="#0B1020" />
+<g transform="translate(0,132)"><path class="w2" d="M0 0 q62.5 -26 125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 V120 H0Z" fill="#46D9C5" fill-opacity=".10" /></g>
+<g transform="translate(0,142)"><path class="w1" d="M0 0 q62.5 -26 125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 t125 0 V120 H0Z" fill="#F2C14E" fill-opacity=".14" /></g></g>
+<rect x=".75" y=".75" width="998.5" height="168.5" rx="19.5" fill="none" stroke="#24304F" stroke-width="1.5" />
+<text x="500.0" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="700" fill="#E8ECF5">Open to data analyst and business analyst internships</text>
+<text x="500.0" y="102" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" fill="#46D9C5">linkedin.com/in/akshit-mishra-605491326</text>
+<style>@media (prefers-reduced-motion:reduce){.flow-particle{display:none}}</style><style>.flow,.bar,.trend,.node,.fl,.w1,.w2{animation:none!important;opacity:1;stroke-dashoffset:0;transform:none}</style></svg>
