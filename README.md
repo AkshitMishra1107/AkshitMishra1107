@@ -4,7 +4,7 @@
 
 I build data pipelines, quality checks, and dashboards with results you can verify.
 
-**[Project portfolio](https://akshitmishra1107.github.io/AkshitMishra1107/#projects)**
+
 
 <details open>
 <summary>Show or hide the terminal profile</summary>
