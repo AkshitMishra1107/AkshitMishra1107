@@ -1,5 +1,5 @@
 <details open>
-<summary>Profile introduction Â· hide animated visuals</summary>
+<summary>Profile introduction · hide animated visuals</summary>
 
 <div align="center">
 
@@ -34,17 +34,17 @@ Currently building BI dashboards as an intern at RSPL Group.
 <tr>
 <td width="50%" valign="top">
 <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/"><img src="assets/card-checkout.svg" alt="Checkout Compass: 822,743 modeled events from 4.3 million official GA4 sample events across 92 days" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><strong>Checkout Compass</strong></a> Â· <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/">Dashboard</a>
+<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><strong>Checkout Compass</strong></a> · <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/">Dashboard</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://akshitmishra1107.github.io/navguard/"><img src="assets/card-navguard.svg" alt="NAVGuard: 42 documented quality controls and parity across 15 DuckDB and Athena models" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/navguard"><strong>NAVGuard</strong></a> Â· <a href="https://akshitmishra1107.github.io/navguard/">Catalog</a>, <a href="https://github.com/AkshitMishra1107/navguard/releases/tag/v0.1.1">Power BI report</a>, and <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/evidence-ledger.md">evidence ledger</a>
+<a href="https://github.com/AkshitMishra1107/navguard"><strong>NAVGuard</strong></a> · <a href="https://akshitmishra1107.github.io/navguard/">Catalog</a>, <a href="https://github.com/AkshitMishra1107/navguard/releases/tag/v0.1.1">Power BI report</a>, and <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/evidence-ledger.md">evidence ledger</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="assets/card-xv6.svg" alt="xv6 Plus: RISC-V copy-on-write fork, paging, and kernel threads with validation results" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><strong>xv6 Plus</strong></a> Â· <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a>
+<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><strong>xv6 Plus</strong></a> · <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="assets/card-aws.svg" alt="AWS ETL Pipeline: 120,746 cleaned observations queryable in Athena; tutorial-based build" width="100%"></a><br>
@@ -66,7 +66,7 @@ Currently building BI dashboards as an intern at RSPL Group.
 <br><br>
 
 <details open>
-<summary>Availability Â· hide animated visuals</summary>
+<summary>Availability · hide animated visuals</summary>
 
 <a>
 <picture>
