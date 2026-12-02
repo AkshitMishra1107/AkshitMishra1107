@@ -1,9 +1,6 @@
-import { cp, mkdir } from 'node:fs/promises';
+import { cp, rm } from 'node:fs/promises';
 
-await cp('site', 'dist', { recursive: true });
-await mkdir('dist/vendor', { recursive: true });
-await Promise.all([
-  cp('node_modules/sql.js/dist/sql-wasm.js', 'dist/vendor/sql-wasm.js'),
-  cp('node_modules/sql.js/dist/sql-wasm.wasm', 'dist/vendor/sql-wasm.wasm'),
-  cp('node_modules/sql.js/LICENSE', 'dist/vendor/sql.js-LICENSE.txt'),
-]);
+const output = new URL('../dist/', import.meta.url);
+
+await rm(output, { recursive: true, force: true });
+await cp(new URL('../site/', import.meta.url), output, { recursive: true });

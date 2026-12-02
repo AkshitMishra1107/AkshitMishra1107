@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Akshit Mishra's engineering portfolio and interactive SQLite lab.">
+  <meta name="description" content="Akshit Mishra's data engineering and analytics portfolio.">
   <meta name="theme-color" content="#211b45">
-  <title>Akshit Mishra | Projects &amp; SQL Lab</title>
+  <title>Akshit Mishra | Engineering Portfolio</title>
   <link rel="icon" href="./assets/dolphin-still.webp" type="image/webp">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
@@ -17,7 +17,6 @@
     <a class="nameplate" href="#main" aria-label="Akshit Mishra, home"><span aria-hidden="true">AM</span> Akshit Mishra</a>
     <nav aria-label="Main navigation">
       <a href="#projects">Projects</a>
-      <a href="#sql-lab">SQL lab</a>
       <a href="https://github.com/AkshitMishra1107">GitHub</a>
     </nav>
   </header>
@@ -27,8 +26,7 @@
         <h1 id="intro">Data engineering<br>&amp; analytics</h1>
         <p>I’m Akshit Mishra. I build data pipelines, quality checks, and dashboards that make their inputs and results easy to verify.</p>
         <div class="hero-links">
-          <a class="button primary" href="#sql-lab">Try the SQL lab</a>
-          <a class="button secondary" href="#projects">Explore projects</a>
+          <a class="button primary" href="#projects">Explore projects</a>
         </div>
       </div>
       <div class="hero-art" id="dolphin">
@@ -166,49 +164,6 @@
         </article>
 
       </div>
-    </section>
-
-    <section id="sql-lab" class="section lab-section" aria-labelledby="sql-heading">
-      <div class="lab-heading">
-        <h2 id="sql-heading">SQL Dolphin Lab</h2>
-        <p>Run real SQLite queries over a small fictional mutual-fund dataset. Pick a starter query, then edit it to explore.</p>
-      </div>
-      <div class="lab-layout">
-        <aside class="lab-help" aria-labelledby="starters-heading">
-          <h3 id="starters-heading">Starter queries</h3>
-          <div class="examples" role="group" aria-label="Starter queries">
-            <button type="button" data-example="stale" aria-pressed="true">Find stale NAVs</button>
-            <button type="button" data-example="categories" aria-pressed="false">Compare fund categories</button>
-            <button type="button" data-example="checks" aria-pressed="false">Summarize failed checks</button>
-          </div>
-          <details class="schema">
-            <summary>Sample database schema</summary>
-            <dl>
-              <dt>funds</dt><dd>fund_id, fund_name, category</dd>
-              <dt>nav_history</dt><dd>fund_id, as_of, nav</dd>
-              <dt>quality_checks</dt><dd>fund_id, checked_on, rule, severity, outcome</dd>
-            </dl>
-          </details>
-          <p class="privacy">The database and queries stay in this browser.</p>
-        </aside>
-
-        <div class="workspace">
-          <form id="query-form" class="editor">
-            <div class="editor-bar">
-              <label for="query">SQL query</label>
-              <button class="button run" id="run-query" type="submit" disabled>Run query</button>
-            </div>
-            <textarea id="query" name="query" rows="9" maxlength="4000" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="query-description shortcut"></textarea>
-            <p id="shortcut" class="shortcut"><kbd>Ctrl</kbd> or <kbd>⌘</kbd> + <kbd>Enter</kbd> to run</p>
-          </form>
-          <div class="output">
-            <p id="query-description" class="query-description"></p>
-            <p id="query-status" role="status" class="query-status">Loading SQLite…</p>
-            <div id="results"></div>
-          </div>
-        </div>
-      </div>
-      <noscript><p>Enable JavaScript to run queries in the browser.</p></noscript>
     </section>
   </main>
   <footer class="footer shell">
