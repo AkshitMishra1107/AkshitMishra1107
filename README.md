@@ -1,80 +1,41 @@
-<details open>
-<summary>Profile introduction · hide animated visuals</summary>
+# Akshit Mishra
 
-<div align="center">
+**Computer Science & Business Systems | Thapar Institute of Engineering & Technology**
 
-<a>
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/header-still.svg">
-<img src="assets/header.svg" alt="Akshit Mishra, data analyst growing into data engineering. Python, SQL, dbt, AWS, and Power BI." width="100%">
-</picture>
-</a>
-
-<br>
-
-Third-year Computer Science and Business Systems student at Thapar Institute, Patiala.
-Currently building BI dashboards as an intern at RSPL Group.
-
-</div>
-
-<br>
-
-<a>
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/pipeline-still.svg">
-<img src="assets/pipeline.svg" alt="Selected tools across independent projects: sources, storage, transformation, querying, and reporting" width="100%">
-</picture>
-</a>
-
-</details>
-
-## Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/"><img src="assets/card-checkout.svg" alt="Checkout Compass: 822,743 modeled events from 4.3 million official GA4 sample events across 92 days" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><strong>Checkout Compass</strong></a> · <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/">Dashboard</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://akshitmishra1107.github.io/navguard/"><img src="assets/card-navguard.svg" alt="NAVGuard: 42 documented quality controls and parity across 15 DuckDB and Athena models" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/navguard"><strong>NAVGuard</strong></a> · <a href="https://akshitmishra1107.github.io/navguard/">Catalog</a>, <a href="https://github.com/AkshitMishra1107/navguard/releases/tag/v0.1.1">Power BI report</a>, and <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/evidence-ledger.md">evidence ledger</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="assets/card-xv6.svg" alt="xv6 Plus: RISC-V copy-on-write fork, paging, and kernel threads with validation results" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><strong>xv6 Plus</strong></a> · <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="assets/card-aws.svg" alt="AWS ETL Pipeline: 120,746 cleaned observations queryable in Athena; tutorial-based build" width="100%"></a><br>
-<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><strong>AWS ETL Pipeline</strong></a>
-</td>
-</tr>
-</table>
-
-## Also built
-
-- [**Ecomlytics**](https://github.com/AkshitMishra1107/Ecomlytics) tracks e-commerce revenue, customer activity, orders, and product performance.
-- [**Smart Temple AWS**](https://github.com/AkshitMishra1107/smart-temple-aws) handles capacity-based group reservations, QR passes, and staff check-in.
-- [**FoodBridge**](https://github.com/AkshitMishra1107/FoodBridge) matches food donations with NGO requests using expiry, distance, and capacity rules.
-
-## Tools
-
-<img src="assets/stack.svg" alt="Analyze: SQL, Python, Power BI, Qlik Sense, Excel. Engineer: AWS, dbt, DuckDB, MySQL, GitHub Actions. Build: Node.js, Express, Firebase, Gemini API, C, C++, Postman." width="100%">
-
-<br><br>
-
-<details open>
-<summary>Availability · hide animated visuals</summary>
-
-<a>
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/footer-still.svg">
-<img src="assets/footer.svg" alt="Open to data analyst and business analyst internships" width="100%">
-</picture>
-</a>
+I build data pipelines, software systems and analytical tools for practical business problems. My interests include data engineering, business analytics, cloud systems and the intersection of technology and business.
 
 [LinkedIn](https://www.linkedin.com/in/akshit-mishra-605491326/)
 
-</details>
+## Experience
+
+**Data Analyst Intern · RSPL Group** — June–July 2026  
+Developed inventory and sales reporting using Qlik Sense, Power BI and SQL. Built a data model connecting six fact tables, validated reporting logic and worked with stakeholders to consolidate operational KPIs.
+
+**Co-Founder · Aurum Digital** — 2025  
+Worked on market research, client outreach, branding and content strategy for local businesses.
+
+## Selected projects
+
+| Project | Overview |
+| :--- | :--- |
+| [**NAVGuard**](https://github.com/AkshitMishra1107/navguard) | Data governance and quality platform with 42 controls and parity across 15 DuckDB and Athena models. [Live catalog](https://akshitmishra1107.github.io/navguard/) · [Implementation guide](https://github.com/AkshitMishra1107/navguard/blob/main/docs/implementation-guide.md) |
+| [**Checkout Compass**](https://github.com/AkshitMishra1107/ecommerce-funnel-analysis) | E-commerce funnel analysis profiling 4.3M GA4 source events, with an interactive analysis of checkout conversion and recovery scenarios. [Dashboard](https://akshitmishra1107.github.io/ecommerce-funnel-analysis/) |
+| [**xv6 Plus**](https://github.com/AkshitMishra1107/os_project_xv6_plus) | Team operating systems project extending the RISC-V xv6 kernel. Contributed to shared-address-space threads and synchronization; documented reproducible memory and integrity tests. [Validation](https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade) |
+| [**Smart Temple AWS**](https://github.com/AkshitMishra1107/smart-temple-aws) | Serverless reservation and admission system with capacity-aware group bookings, QR passes and a staff dashboard. |
+| [**Ecomlytics**](https://github.com/AkshitMishra1107/Ecomlytics) | Full-stack e-commerce analytics platform with MySQL, Express.js and SQL-driven reporting APIs. |
+| [**AWS ETL Pipeline**](https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis) | Tutorial-based cloud data pipeline using S3, Glue, Lambda and Athena; reconciled 120,746 video observations and resolved duplicate-join inflation in the reporting dataset. |
+
+Additional work: [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge) · [Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles) · [Gritfit](https://github.com/AkshitMishra1107/Gritfit)
+
+## Technical and business toolkit
+
+| Area | Skills |
+| :--- | :--- |
+| Data engineering | Python, SQL, dbt, AWS S3, Glue, Lambda, Athena, DuckDB, MySQL |
+| Analytics and BI | Power BI, Qlik Sense, Excel, data modeling, KPI reporting, statistical analysis |
+| Software and systems | C, C++, JavaScript, Node.js, Express, REST APIs, Git, GitHub Actions |
+| Business | Requirements analysis, stakeholder collaboration, market research, operational reporting |
+
+---
+
+Open to internship opportunities across technology, analytics, business operations and consulting.
