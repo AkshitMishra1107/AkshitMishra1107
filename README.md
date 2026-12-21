@@ -27,14 +27,31 @@ Worked on market research, client outreach, branding and content strategy for lo
 
 Additional work: [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge) · [Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles) · [Gritfit](https://github.com/AkshitMishra1107/Gritfit)
 
-## Technical and business toolkit
+## Technology stack
 
-| Area | Skills |
-| :--- | :--- |
-| Data engineering | Python, SQL, dbt, AWS S3, Glue, Lambda, Athena, DuckDB, MySQL |
-| Analytics and BI | Power BI, Qlik Sense, Excel, data modeling, KPI reporting, statistical analysis |
-| Software and systems | C, C++, JavaScript, Node.js, Express, REST APIs, Git, GitHub Actions |
-| Business | Requirements analysis, stakeholder collaboration, market research, operational reporting |
+**Data engineering & cloud**
+
+![Python](https://img.shields.io/badge/Python-326B98?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-40566D?style=for-the-badge) ![MySQL](https://img.shields.io/badge/MySQL-2C6178?style=for-the-badge&logo=mysql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-252B32?style=for-the-badge&logo=duckdb&logoColor=FFF000) ![dbt](https://img.shields.io/badge/dbt-A4432E?style=for-the-badge) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![BigQuery](https://img.shields.io/badge/BigQuery-325EAA?style=for-the-badge&logo=googlebigquery&logoColor=white)
+
+AWS S3, Glue, Lambda and Athena · ETL/ELT · data modeling and validation
+
+**Analytics & business intelligence**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-8A6909?style=for-the-badge) ![Qlik Sense](https://img.shields.io/badge/Qlik%20Sense-22734C?style=for-the-badge&logo=qlik&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-216447?style=for-the-badge) ![pandas](https://img.shields.io/badge/pandas-39316A?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-375B86?style=for-the-badge&logo=numpy&logoColor=white)
+
+KPI reporting · dashboard development · statistical analysis
+
+**Development & systems**
+
+![C](https://img.shields.io/badge/C-455A78?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-305E91?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-806600?style=for-the-badge&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-366B3B?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-30363D?style=for-the-badge&logo=express&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-A84635?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-355A9B?style=for-the-badge&logo=githubactions&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-9A5A12?style=for-the-badge&logo=firebase&logoColor=white)
+
+REST APIs · Git-based development · CI/CD
+
+**Business skills**
+
+Requirements analysis · stakeholder collaboration · market research · operational reporting
 
 ---
 
