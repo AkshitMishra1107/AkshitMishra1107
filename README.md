@@ -1,8 +1,8 @@
 # Akshit Mishra
 
-**Computer Science & Business Systems | Thapar Institute of Engineering & Technology**
+**Third-year B.E. student, Computer Science & Business Systems | Thapar Institute of Engineering & Technology**
 
-I build data pipelines, software systems and analytical tools for practical business problems. My interests include data engineering, business analytics, cloud systems and the intersection of technology and business.
+I build reliable data pipelines, analytical tools and software systems for practical business problems. My interests include data engineering, business and product analytics, cloud systems and technology-enabled operations.
 
 [LinkedIn](https://www.linkedin.com/in/akshit-mishra-605491326/)
 
@@ -38,4 +38,4 @@ Additional work: [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge) ·
 
 ---
 
-Open to internship opportunities across technology, analytics, business operations and consulting.
+Open to internships across data engineering, analytics, product development, business operations and technology consulting.
