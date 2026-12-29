@@ -24,8 +24,9 @@ Worked on market research, client outreach, branding and content strategy for lo
 | [**Smart Temple AWS**](https://github.com/AkshitMishra1107/smart-temple-aws) | Serverless reservation and admission system with capacity-aware group bookings, QR passes and a staff dashboard. |
 | [**Ecomlytics**](https://github.com/AkshitMishra1107/Ecomlytics) | Full-stack e-commerce analytics platform with MySQL, Express.js and SQL-driven reporting APIs. |
 | [**AWS ETL Pipeline**](https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis) | Tutorial-based cloud data pipeline using S3, Glue, Lambda and Athena; reconciled 120,746 video observations and resolved duplicate-join inflation in the reporting dataset. |
+| [**Gritfit**](https://github.com/AkshitMishra1107/Gritfit) | Standalone Android app for workout consistency, with editable schedules, photo check-ins, optional SMS accountability and a voice coach. [Requirements and build history](https://github.com/AkshitMishra1107/Gritfit/blob/main/docs/planning/README.md) |
 
-Additional work: [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge) · [Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles) · [Gritfit](https://github.com/AkshitMishra1107/Gritfit)
+Additional work: [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge) · [Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles)
 
 ## Technology stack
 
