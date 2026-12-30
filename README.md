@@ -53,10 +53,29 @@ Third-year B.E. student building reliable data pipelines, analytical tools and s
 
 ## Other projects
 
-- **[Smart Temple AWS](https://github.com/AkshitMishra1107/smart-temple-aws)** — Serverless reservation and admission system with capacity-aware group bookings, QR passes and a staff dashboard.
-- **[FoodBridge](https://github.com/AkshitMishra1107/FoodBridge)** — Full-stack surplus food redistribution prototype with role-based workflows and explainable priority matching.
-- **[Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles)** — 24-hour hackathon prototype for city-based wellness travel discovery and itinerary planning.
-- **[CourtEase](https://github.com/AkshitMishra1107/courtease)** — Academic legal-tech prototype for judgment search, document summarization and case tracking.
+### [Smart Temple AWS](https://github.com/AkshitMishra1107/smart-temple-aws)
+
+Serverless booking and admission prototype for temples, designed to make demand and expected arrivals more predictable. Devotees can reserve General Darshan or a scheduled Aarti for a group, receive a QR pass, and choose a quieter available time slot when capacity is constrained. Staff manage reservations, walk-in quotas, entry validation and schedules. The backend enforces capacity in people and prevents duplicate admission from used or cancelled passes.
+
+**Stack:** Python · AWS Lambda · API Gateway · AWS SAM · Vite
+
+### [FoodBridge](https://github.com/AkshitMishra1107/FoodBridge)
+
+Full-stack food redistribution prototype connecting restaurants, NGOs and volunteers. It supports role-based donor listings, NGO requests, volunteer dispatch and a two-sided approval workflow for food allocations. An explainable priority engine considers expiry urgency, receiving capacity, location fit, storage and volunteer feasibility to rank potential matches for human approval.
+
+**Stack:** Node.js · REST APIs · JSON persistence · SMTP
+
+### [Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles)
+
+Built during a 24-hour hackathon, this wellness-oriented travel discovery prototype helps users explore city experiences, find points of interest and assemble a personal itinerary. It uses OpenStreetMap data for discovery, links locations to Google Maps, and supports optional image enrichment and Gemini-powered chat.
+
+**Stack:** React · Vite · Node.js · Express · Overpass API · JSON
+
+### [CourtEase](https://github.com/AkshitMishra1107/courtease)
+
+Academic legal-tech prototype that combines judgment search, document summarization and case-management workflows. Users can search judgments through Indian Kanoon, upload sample documents for AI-assisted summaries, and organize case notes, hearing dates and status updates. It is a research and workflow demonstration, not a production legal service.
+
+**Stack:** Node.js · Express · Firebase · Google Gemini · Indian Kanoon API
 
 ## Experience
 
