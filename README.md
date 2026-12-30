@@ -43,8 +43,8 @@ I build reliable data pipelines, analytical tools and software systems for pract
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/gritfit.svg" alt="Gritfit — animated project thumbnail" width="420"></a>
-<p>Standalone Android app with editable schedules, photo check-ins, optional SMS accountability and a voice coach.</p>
+<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/7fb2e4d543ac2eca0456e7308d63fba17f24d46b/assets/portfolio/gritfit.svg" alt="Gritfit — animated project thumbnail" width="420"></a>
+<p>Commitment-tracking Android app with editable workout schedules, photo check-ins, optional SMS accountability and a voice coach.</p>
 <p><a href="https://github.com/AkshitMishra1107/Gritfit">Repository</a> · <a href="https://github.com/AkshitMishra1107/Gritfit/blob/main/docs/planning/README.md">Build history</a></p>
 </td>
 <td width="50%" valign="top">
