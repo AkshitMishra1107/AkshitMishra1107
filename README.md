@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/88cdfe9062e4c8789d477f5d3d0e73e76283cb59/assets/portfolio/v6/intro.svg" alt="Akshit Mishra — data engineering, analytics and product development." width="840">
+<img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/f70234390bd4bfb018d7237c4949a5bf494671f6/assets/portfolio/v6/intro.svg" alt="Akshit Mishra — data engineering, analytics and product development." width="840">
 
 Building reliable data pipelines, analytical tools and software systems for practical business problems.
 
