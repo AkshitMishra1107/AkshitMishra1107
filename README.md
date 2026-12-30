@@ -17,14 +17,14 @@ Building reliable data pipelines, analytical tools and software systems for prac
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/navguard"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/bdc5cdd044b5b64b4e041eaae4cecacbd4fcac0b/assets/portfolio/v7/navguard.gif" alt="NAVGuard — animated metal-like validation gates, rejected-record correction and trusted data" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/navguard"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/bdc5cdd044b5b64b4e041eaae4cecacbd4fcac0b/assets/portfolio/v7/navguard.gif" alt="NAVGuard — animated metal-like validation gates, rejected-record correction and trusted data" width="380"></a>
 <p>Data quality and correction-lineage pipeline for synthetic mutual-fund NAV data. Designed <strong>42 quality controls</strong>, replay and correction propagation, with documented validation and lineage.</p>
 <p>Compared <strong>15 dbt models</strong> across DuckDB and Athena, verifying matching row counts and NAV totals, with <strong>35 tests passing per engine</strong>.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/5ac7ded81e584a579d0db6c4f8c57125b166b824/assets/portfolio/v5/navguard-stack.svg" alt="Python, SQL, dbt, DuckDB, Athena" width="366"></p>
 <p><a href="https://github.com/AkshitMishra1107/navguard">Repository</a> · <a href="https://akshitmishra1107.github.io/navguard/">Live catalog</a> · <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/implementation-guide.md">Implementation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/84e936039bc2cee2856b1136279b4b4b9b811f4d/assets/portfolio/v7/checkout.gif" alt="Checkout Compass — animated customers dropping from the ordered funnel and reaching purchase" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/84e936039bc2cee2856b1136279b4b4b9b811f4d/assets/portfolio/v7/checkout.gif" alt="Checkout Compass — animated customers dropping from the ordered funnel and reaching purchase" width="380"></a>
 <p>End-to-end e-commerce funnel analysis in Python and DuckDB SQL, profiling <strong>4.3M GA4 sample events</strong> across 92 days. Built an ordered session funnel, device/channel segmentation, and revenue diagnostics.</p>
 <p>Identified <strong>2,378 recorded checkout exits (46.4%)</strong> and built a dashboard separating observed revenue from hypothetical recovery scenarios. Documented tracking and sample-data limitations.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/b93e9abf477644acbdba2603db0a54d9e3ce9471/assets/portfolio/v5/checkout-stack.svg" alt="Python, DuckDB, SQL, JavaScript, BigQuery" width="334"></p>
@@ -33,30 +33,30 @@ Building reliable data pipelines, analytical tools and software systems for prac
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/412ab9dea6c3a24df4f9d5696e3da163ff387df4/assets/portfolio/v7/xv6.gif" alt="xv6 Plus — animated typography poster of shared memory, thread scheduling and debugger" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/412ab9dea6c3a24df4f9d5696e3da163ff387df4/assets/portfolio/v7/xv6.gif" alt="xv6 Plus — animated typography poster of shared memory, thread scheduling and debugger" width="380"></a>
 <p>Extended the RISC-V xv6 kernel in C as part of a team of three. Prepared shared-address-space memory management and contributed kernel threads and futex-backed synchronization. The team also implemented lazy allocation, copy-on-write fork, FIFO/Clock/Random paging, syscall tracing, signals and an in-guest debugger.</p>
 <p>Team validation byte-verified <strong>3,072 pages</strong> under an 8 MiB limit, found zero orphan, duplicate or invalid swap references, and detected all four injected corruption cases.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/4b89212b44e0b1448ca98681773c18f0b2405740/assets/portfolio/v5/xv6-stack.svg" alt="C, RISC-V, QEMU" width="164"></p>
 <p><a href="https://github.com/AkshitMishra1107/os_project_xv6_plus">Repository</a> · <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/30848ac25f50ed4b553e39b9197af5d686d47704/assets/portfolio/v7/etl.gif" alt="AWS ETL Pipeline — continuously animated records flowing through S3, Glue and Lambda, Parquet, and Athena" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/30848ac25f50ed4b553e39b9197af5d686d47704/assets/portfolio/v7/etl.gif" alt="AWS ETL Pipeline — continuously animated records flowing through S3, Glue and Lambda, Parquet, and Athena" width="380"></a>
 <p>Tutorial-based end-to-end AWS cloud ETL pipeline for <strong>120K+ records</strong>, using Glue crawlers and the Data Catalog, S3-triggered Lambda automation for JSON-to-Parquet processing, and Athena reporting.</p>
 <p>Implemented row-count reconciliation, deduplicated SQL lookups and data quality checks; resolved a 1.2M-row join inflation and recovered dropped CSV records, resulting in <strong>120,746 verified rows</strong>. Documented the pipeline and checks.</p>
-<p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/97c45668a7a5c3316c9fac6bf78db1babb025b39/assets/portfolio/v5/etl-stack.svg" alt="AWS S3, Glue, Lambda, Athena, Python, SQL, Parquet" width="395"></p>
+<p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/97c45668a7a5c3316c9fac6bf78db1babb025b39/assets/portfolio/v5/etl-stack.svg" alt="AWS S3, Glue, Lambda, Athena, Python, SQL, Parquet" width="365"></p>
 <p><a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis">Repository</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/b9aa105e701d9b09f1cf001aabd53e33bcd276a0/assets/portfolio/v7/gritfit.gif" alt="Gritfit — animated handwritten commitment journal, orange completion check and next promise" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/b9aa105e701d9b09f1cf001aabd53e33bcd276a0/assets/portfolio/v7/gritfit.gif" alt="Gritfit — animated handwritten commitment journal, orange completion check and next promise" width="380"></a>
 <p>Recovery-first fitness commitment-tracking Android app. Users plan routines and editable workouts, record evidence with photo check-ins, review their follow-through and recover after missed sessions without treating a streak as the goal.</p>
 <p>Built optional consent-based SMS accountability, a voice coach, protected rest, contribution calendar, and an earlier FastAPI/SQLite web experience. The native release candidate is documented with test evidence; owner-handset testing remains outstanding.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/d77f6a20800be908246b5ddbbb579b50174cffe7/assets/portfolio/v5/gritfit-stack.svg" alt="Android, Gradle, FastAPI, SQLite" width="299"></p>
 <p><a href="https://github.com/AkshitMishra1107/Gritfit">Repository</a> · <a href="https://github.com/AkshitMishra1107/Gritfit/blob/main/docs/planning/README.md">Build history</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Ecomlytics"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/a49259b56dc9b15d3b62c70844f9ff5578aba36c/assets/portfolio/v7/ecomlytics.gif" alt="Ecomlytics — animated transaction records transforming into illustrative revenue and product insights" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Ecomlytics"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/a49259b56dc9b15d3b62c70844f9ff5578aba36c/assets/portfolio/v7/ecomlytics.gif" alt="Ecomlytics — animated transaction records transforming into illustrative revenue and product insights" width="380"></a>
 <p>Full-stack e-commerce analytics dashboard with a normalized <strong>7-table MySQL database</strong> and integrity constraints. Built <strong>14+ REST APIs</strong> using optimized SQL for revenue trends, product performance, orders and customer analytics.</p>
 <p>Created a responsive SQL-driven insights frontend and automated deployment to Vercel with GitHub Actions CI/CD.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/b3c0ddeb540d9883216c3b0452df9e3c84b81081/assets/portfolio/v5/ecomlytics-stack.svg" alt="MySQL, Node.js, Express, JavaScript, GitHub Actions, Vercel" width="362"></p>
