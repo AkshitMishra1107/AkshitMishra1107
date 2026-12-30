@@ -1,18 +1,14 @@
-# Akshit Mishra
+<img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/90d844de25906d8c7b221069025a17ed82cd16c0/assets/portfolio/intro.svg" alt="Akshit Mishra — third-year Computer Science and Business Systems student at Thapar Institute. Data engineering, product analytics and business systems." width="840">
 
-**Third-year B.E. student, Computer Science & Business Systems | Thapar Institute of Engineering & Technology**
-
-I build reliable data pipelines, analytical tools and software systems for practical business problems. My interests include data engineering, business and product analytics, cloud systems and technology-enabled operations.
+Third-year B.E. student building reliable data pipelines, analytical tools and software systems for practical business problems.
 
 [LinkedIn](https://www.linkedin.com/in/akshit-mishra-605491326/)
 
 ## Technology stack
 
-<table>
-<tr><td valign="middle" width="24%"><strong>Data engineering &amp; cloud</strong></td><td><img alt="Python" src="https://img.shields.io/badge/Python-326B98?style=flat-square&amp;logo=python&amp;logoColor=white" height="20"> <img alt="SQL" src="https://img.shields.io/badge/SQL-40566D?style=flat-square" height="20"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-2C6178?style=flat-square&amp;logo=mysql&amp;logoColor=white" height="20"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-252B32?style=flat-square&amp;logo=duckdb&amp;logoColor=FFF000" height="20"> <img alt="dbt" src="https://img.shields.io/badge/dbt-A4432E?style=flat-square" height="20"> <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" height="20"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-325EAA?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" height="20"><br><sub>AWS S3, Glue, Lambda and Athena · ETL/ELT · data modeling and validation</sub></td></tr>
-<tr><td valign="middle" width="24%"><strong>Analytics &amp; business intelligence</strong></td><td><img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-8A6909?style=flat-square" height="20"> <img alt="Qlik Sense" src="https://img.shields.io/badge/Qlik%20Sense-22734C?style=flat-square&amp;logo=qlik&amp;logoColor=white" height="20"> <img alt="Excel" src="https://img.shields.io/badge/Excel-216447?style=flat-square" height="20"> <img alt="pandas" src="https://img.shields.io/badge/pandas-39316A?style=flat-square&amp;logo=pandas&amp;logoColor=white" height="20"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-375B86?style=flat-square&amp;logo=numpy&amp;logoColor=white" height="20"><br><sub>KPI reporting · dashboard development · statistical analysis</sub></td></tr>
-<tr><td valign="middle" width="24%"><strong>Development &amp; systems</strong></td><td><img alt="C" src="https://img.shields.io/badge/C-455A78?style=flat-square&amp;logo=c&amp;logoColor=white" height="20"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-305E91?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="20"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-806600?style=flat-square&amp;logo=javascript&amp;logoColor=white" height="20"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-366B3B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" height="20"> <img alt="Express" src="https://img.shields.io/badge/Express-30363D?style=flat-square&amp;logo=express&amp;logoColor=white" height="20"> <img alt="Git" src="https://img.shields.io/badge/Git-A84635?style=flat-square&amp;logo=git&amp;logoColor=white" height="20"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-355A9B?style=flat-square&amp;logo=githubactions&amp;logoColor=white" height="20"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-9A5A12?style=flat-square&amp;logo=firebase&amp;logoColor=white" height="20"><br><sub>REST APIs · Git-based development · CI/CD</sub></td></tr>
-</table>
+<img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/5b8e63dbf3cbc9518c6291035277c08bd0e4af80/assets/portfolio/tech-stack.svg" alt="Data engineering: Python, SQL, MySQL, DuckDB, dbt, BigQuery. Analytics and BI: Power BI, Qlik Sense, Excel, pandas, NumPy. Development: C, C++, JavaScript, React, Node.js, Express. Cloud and tooling: AWS, Firebase, Git, GitHub Actions." width="840">
+
+<sub>AWS S3, Glue, Lambda and Athena · ETL/ELT · data modeling and validation · KPI reporting · REST APIs · CI/CD</sub>
 
 ## Featured projects
 
