@@ -24,7 +24,7 @@ I build reliable data pipelines, analytical tools and software systems for pract
 <p><a href="https://github.com/AkshitMishra1107/navguard">Repository</a> · <a href="https://akshitmishra1107.github.io/navguard/">Live catalog</a> · <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/implementation-guide.md">Implementation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/checkout.svg" alt="Checkout Compass — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/1eee1477c0ed48bbdc32e258f6407bfa6e1c0b54/assets/portfolio/checkout.svg" alt="Checkout Compass — animated project thumbnail" width="420"></a>
 <p>E-commerce funnel analysis profiling 4.3M GA4 source events, with an interactive analysis of checkout conversion and recovery scenarios.</p>
 <p><a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis">Repository</a> · <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/">Dashboard</a></p>
 </td>
