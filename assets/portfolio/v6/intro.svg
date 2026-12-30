@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="128" viewBox="0 0 840 128" role="img" aria-labelledby="title desc">
+<title id="title">Akshit Mishra</title><desc id="desc">Data engineering, analytics and product development.</desc>
+<style>
+.name{fill:#F3EFE5}.accent{fill:#D6AD7B}.role{fill:#B7C0CC}.sep{fill:#697583}
+@media(prefers-color-scheme:light){.name{fill:#20252B}.accent{fill:#935C2C}.role{fill:#4D5965}.sep{fill:#7A8793}}
+</style>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="0" y="68" font-size="64" font-weight="700" letter-spacing="-2.5" class="name">Akshit Mishra</text>
+<text x="2" y="105" font-size="20" font-weight="400" class="role" xml:space="preserve"><tspan class="accent" font-weight="700">Data engineering</tspan><tspan class="sep">  /  </tspan>Analytics<tspan class="sep">  /  </tspan>Product development</text>
+</g></svg>
