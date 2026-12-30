@@ -6,6 +6,14 @@ I build reliable data pipelines, analytical tools and software systems for pract
 
 [LinkedIn](https://www.linkedin.com/in/akshit-mishra-605491326/)
 
+## Technology stack
+
+<table>
+<tr><td valign="middle" width="24%"><strong>Data engineering &amp; cloud</strong></td><td><img alt="Python" src="https://img.shields.io/badge/Python-326B98?style=flat-square&amp;logo=python&amp;logoColor=white" height="20"> <img alt="SQL" src="https://img.shields.io/badge/SQL-40566D?style=flat-square" height="20"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-2C6178?style=flat-square&amp;logo=mysql&amp;logoColor=white" height="20"> <img alt="DuckDB" src="https://img.shields.io/badge/DuckDB-252B32?style=flat-square&amp;logo=duckdb&amp;logoColor=FFF000" height="20"> <img alt="dbt" src="https://img.shields.io/badge/dbt-A4432E?style=flat-square" height="20"> <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" height="20"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-325EAA?style=flat-square&amp;logo=googlebigquery&amp;logoColor=white" height="20"><br><sub>AWS S3, Glue, Lambda and Athena · ETL/ELT · data modeling and validation</sub></td></tr>
+<tr><td valign="middle" width="24%"><strong>Analytics &amp; business intelligence</strong></td><td><img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-8A6909?style=flat-square" height="20"> <img alt="Qlik Sense" src="https://img.shields.io/badge/Qlik%20Sense-22734C?style=flat-square&amp;logo=qlik&amp;logoColor=white" height="20"> <img alt="Excel" src="https://img.shields.io/badge/Excel-216447?style=flat-square" height="20"> <img alt="pandas" src="https://img.shields.io/badge/pandas-39316A?style=flat-square&amp;logo=pandas&amp;logoColor=white" height="20"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-375B86?style=flat-square&amp;logo=numpy&amp;logoColor=white" height="20"><br><sub>KPI reporting · dashboard development · statistical analysis</sub></td></tr>
+<tr><td valign="middle" width="24%"><strong>Development &amp; systems</strong></td><td><img alt="C" src="https://img.shields.io/badge/C-455A78?style=flat-square&amp;logo=c&amp;logoColor=white" height="20"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-305E91?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="20"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-806600?style=flat-square&amp;logo=javascript&amp;logoColor=white" height="20"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-366B3B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" height="20"> <img alt="Express" src="https://img.shields.io/badge/Express-30363D?style=flat-square&amp;logo=express&amp;logoColor=white" height="20"> <img alt="Git" src="https://img.shields.io/badge/Git-A84635?style=flat-square&amp;logo=git&amp;logoColor=white" height="20"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-355A9B?style=flat-square&amp;logo=githubactions&amp;logoColor=white" height="20"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-9A5A12?style=flat-square&amp;logo=firebase&amp;logoColor=white" height="20"><br><sub>REST APIs · Git-based development · CI/CD</sub></td></tr>
+</table>
+
 ## Selected projects
 
 <a href="https://github.com/AkshitMishra1107/navguard"><img src="assets/portfolio/navguard.svg" width="822" alt="NAVGuard — project visualization"></a>
@@ -62,28 +70,6 @@ Developed inventory and sales reporting using Qlik Sense, Power BI and SQL. Buil
 
 **Co-Founder · Aurum Digital** — 2025  
 Worked on market research, client outreach, branding and content strategy for local businesses.
-
-## Technology stack
-
-**Data engineering & cloud**
-
-![Python](https://img.shields.io/badge/Python-326B98?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-40566D?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-2C6178?style=flat-square&logo=mysql&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-252B32?style=flat-square&logo=duckdb&logoColor=FFF000) ![dbt](https://img.shields.io/badge/dbt-A4432E?style=flat-square) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![BigQuery](https://img.shields.io/badge/BigQuery-325EAA?style=flat-square&logo=googlebigquery&logoColor=white)
-
-AWS S3, Glue, Lambda and Athena · ETL/ELT · data modeling and validation
-
-**Analytics & business intelligence**
-
-![Power BI](https://img.shields.io/badge/Power%20BI-8A6909?style=flat-square) ![Qlik Sense](https://img.shields.io/badge/Qlik%20Sense-22734C?style=flat-square&logo=qlik&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-216447?style=flat-square) ![pandas](https://img.shields.io/badge/pandas-39316A?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-375B86?style=flat-square&logo=numpy&logoColor=white)
-
-KPI reporting · dashboard development · statistical analysis
-
-**Development & systems**
-
-![C](https://img.shields.io/badge/C-455A78?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-305E91?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-806600?style=flat-square&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-366B3B?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-30363D?style=flat-square&logo=express&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-A84635?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-355A9B?style=flat-square&logo=githubactions&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-9A5A12?style=flat-square&logo=firebase&logoColor=white)
-
-REST APIs · Git-based development · CI/CD
 
 **Business skills**
 
