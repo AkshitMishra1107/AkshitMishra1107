@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/d24ee7a5615678dfa3a6c49b3465921eac25eae7/assets/portfolio/v4/intro.svg" alt="Akshit Mishra — third-year Computer Science and Business Systems student at Thapar Institute. Data engineering, analytics and product development." width="840">
 
-Third-year B.E. student building reliable data pipelines, analytical tools and software systems for practical business problems.
+Building reliable data pipelines, analytical tools and software systems for practical business problems.
 
 [LinkedIn](https://www.linkedin.com/in/akshit-mishra-605491326/)
 
@@ -93,45 +93,6 @@ Academic legal-tech prototype that combines judgment search, document summarizat
 
 <img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/0145c07f079606c56e65aee1ecfeb847ae097be2/assets/portfolio/v4/courtease-stack.svg" alt="Node.js, Express, Firebase, Gemini API, Indian Kanoon API" width="473">
 
-## Experience
-
-### Data Analyst Intern · RSPL Group
-Gurugram, India · June–July 2026
-
-- Engineered a scalable Qlik Sense data model connecting six fact tables to item and plant dimensions through composite link tables, with zero synthetic keys.
-- Built an enterprise reporting dashboard consolidating stock movement, pending orders, in-transit inventory and month-to-date sales KPIs. Extended reporting to Power BI using DAX measures.
-- Standardized shared date-range variables and Pick/Match toggles, validated data queries, and collaborated with stakeholders to translate ambiguous requirements into a solution adopted across teams.
-
-### Co-Founder · Aurum Digital
-Remote · 2025
-
-- Ran a digital growth initiative for local businesses, including market research, content strategy, branding, client outreach and delivery.
-
-## Education
-
-**Thapar Institute of Engineering & Technology (TIET)** · Patiala, Punjab  
-B.E. in Computer Science and Business Systems · 2024–2028 · CGPA: 8.22/10
-
-**Police DAV Public School** · Ludhiana, Punjab  
-Senior Secondary (XII): 94.4% · Secondary (X): 97.4% · 2024
-
-## Certifications & learning
-
-- **AWS Academy Graduate:** Cloud Foundations and Cloud Developing (training badges)
-- **Data Engineering on AWS:** Sourcing & Storage; Cataloging, Processing, Analytics & Visualization — LinkedIn Learning
-- **Complete Guide to Power BI for Data Analysts** — Microsoft Press / LinkedIn Learning
-- **Data Analytics Essentials** and **Introduction to Data Science** — Cisco
-- **Getting Started with Data** — IBM
-- **Social Media Marketing** — HP LIFE
-- **Five Digital Marketing Strategies to Drive Conversions** — LinkedIn Learning
-
-## Leadership & activities
-
-- Core Design & Outreach Member, IETE Student Forum
-- Core Design Member, Saturnalia
-- Core Design & Marketing Member, Markfin, TIET
-- Led promotional design, technical event outreach and marketing initiatives for major college events.
-
 ---
 
-Open to internships across data engineering, analytics, product development, business operations and technology consulting.
+Open to internships in data engineering, analytics, product development and technology consulting.
