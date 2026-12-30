@@ -19,36 +19,36 @@ I build reliable data pipelines, analytical tools and software systems for pract
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/navguard"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/navguard.svg" alt="NAVGuard — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/navguard"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/navguard.svg" alt="NAVGuard — animated project thumbnail" width="420"></a>
 <p>Data governance and quality platform with 42 controls and parity across 15 DuckDB and Athena models.</p>
 <p><a href="https://github.com/AkshitMishra1107/navguard">Repository</a> · <a href="https://akshitmishra1107.github.io/navguard/">Live catalog</a> · <a href="https://github.com/AkshitMishra1107/navguard/blob/main/docs/implementation-guide.md">Implementation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/checkout.svg" alt="Checkout Compass — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/checkout.svg" alt="Checkout Compass — animated project thumbnail" width="420"></a>
 <p>E-commerce funnel analysis profiling 4.3M GA4 source events, with an interactive analysis of checkout conversion and recovery scenarios.</p>
 <p><a href="https://github.com/AkshitMishra1107/ecommerce-funnel-analysis">Repository</a> · <a href="https://akshitmishra1107.github.io/ecommerce-funnel-analysis/">Dashboard</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/xv6.svg" alt="xv6 Plus — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/os_project_xv6_plus"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/xv6.svg" alt="xv6 Plus — animated project thumbnail" width="420"></a>
 <p>Team RISC-V xv6 extension. Contributed shared-address-space threads and synchronization; documented reproducible memory and integrity tests.</p>
 <p><a href="https://github.com/AkshitMishra1107/os_project_xv6_plus">Repository</a> · <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/etl.svg" alt="AWS ETL Pipeline — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/etl.svg" alt="AWS ETL Pipeline — animated project thumbnail" width="420"></a>
 <p>Tutorial-based cloud pipeline; reconciled 120,746 video observations and resolved duplicate-join inflation in the reporting dataset.</p>
 <p><a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis">Repository</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/gritfit.svg" alt="Gritfit — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/gritfit.svg" alt="Gritfit — animated project thumbnail" width="420"></a>
 <p>Standalone Android app with editable schedules, photo check-ins, optional SMS accountability and a voice coach.</p>
 <p><a href="https://github.com/AkshitMishra1107/Gritfit">Repository</a> · <a href="https://github.com/AkshitMishra1107/Gritfit/blob/main/docs/planning/README.md">Build history</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Ecomlytics"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/574c2d5d3c396a411381daa07beb4f7c63baa56c/assets/portfolio/ecomlytics.svg" alt="Ecomlytics — animated project thumbnail" width="420"></a>
+<a href="https://github.com/AkshitMishra1107/Ecomlytics"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/953e8433d49165729d18c50c71784b2ecf784fe8/assets/portfolio/ecomlytics.svg" alt="Ecomlytics — animated project thumbnail" width="420"></a>
 <p>Full-stack e-commerce analytics platform with MySQL, Express.js and SQL-driven reporting APIs.</p>
 <p><a href="https://github.com/AkshitMishra1107/Ecomlytics">Repository</a> · <a href="https://ecomlytics-eight.vercel.app">Live app</a></p>
 </td>
