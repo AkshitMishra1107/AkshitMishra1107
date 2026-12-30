@@ -14,7 +14,7 @@ I build reliable data pipelines, analytical tools and software systems for pract
 <tr><td valign="middle" width="24%"><strong>Development &amp; systems</strong></td><td><img alt="C" src="https://img.shields.io/badge/C-455A78?style=flat-square&amp;logo=c&amp;logoColor=white" height="20"> <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-305E91?style=flat-square&amp;logo=cplusplus&amp;logoColor=white" height="20"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-806600?style=flat-square&amp;logo=javascript&amp;logoColor=white" height="20"> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-366B3B?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" height="20"> <img alt="Express" src="https://img.shields.io/badge/Express-30363D?style=flat-square&amp;logo=express&amp;logoColor=white" height="20"> <img alt="Git" src="https://img.shields.io/badge/Git-A84635?style=flat-square&amp;logo=git&amp;logoColor=white" height="20"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-355A9B?style=flat-square&amp;logo=githubactions&amp;logoColor=white" height="20"> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-9A5A12?style=flat-square&amp;logo=firebase&amp;logoColor=white" height="20"><br><sub>REST APIs · Git-based development · CI/CD</sub></td></tr>
 </table>
 
-## Selected projects
+## Featured projects
 
 <table>
 <tr>
@@ -36,18 +36,6 @@ I build reliable data pipelines, analytical tools and software systems for pract
 <p><a href="https://github.com/AkshitMishra1107/os_project_xv6_plus">Repository</a> · <a href="https://github.com/AkshitMishra1107/os_project_xv6_plus/tree/main/docs/results/validation-upgrade">Validation</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/smart-temple-aws"><img src="assets/portfolio/temple.svg" alt="Smart Temple AWS — animated project thumbnail" width="420"></a>
-<p>Serverless reservation and admission system with capacity-aware group bookings, QR passes and a staff dashboard.</p>
-<p><a href="https://github.com/AkshitMishra1107/smart-temple-aws">Repository</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Ecomlytics"><img src="assets/portfolio/ecomlytics.svg" alt="Ecomlytics — animated project thumbnail" width="420"></a>
-<p>Full-stack e-commerce analytics platform with MySQL, Express.js and SQL-driven reporting APIs.</p>
-<p><a href="https://github.com/AkshitMishra1107/Ecomlytics">Repository</a> · <a href="https://ecomlytics-eight.vercel.app">Live app</a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis"><img src="assets/portfolio/etl.svg" alt="AWS ETL Pipeline — animated project thumbnail" width="420"></a>
 <p>Tutorial-based cloud pipeline; reconciled 120,746 video observations and resolved duplicate-join inflation in the reporting dataset.</p>
 <p><a href="https://github.com/AkshitMishra1107/Data-Engineering-ETL-Pipeline-Analysis">Repository</a></p>
@@ -60,24 +48,19 @@ I build reliable data pipelines, analytical tools and software systems for pract
 <p><a href="https://github.com/AkshitMishra1107/Gritfit">Repository</a> · <a href="https://github.com/AkshitMishra1107/Gritfit/blob/main/docs/planning/README.md">Build history</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/FoodBridge"><img src="assets/portfolio/foodbridge.svg" alt="FoodBridge — animated project thumbnail" width="420"></a>
-<p>Full-stack surplus food redistribution prototype with role-based workflows and explainable priority matching.</p>
-<p><a href="https://github.com/AkshitMishra1107/FoodBridge">Repository</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Mindful-Miles"><img src="assets/portfolio/mindful.svg" alt="Mindful Miles — animated project thumbnail" width="420"></a>
-<p>24-hour hackathon prototype for city-based wellness travel discovery and itinerary planning.</p>
-<p><a href="https://github.com/AkshitMishra1107/Mindful-Miles">Repository</a></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/courtease"><img src="assets/portfolio/court.svg" alt="CourtEase — animated project thumbnail" width="420"></a>
-<p>Academic legal-tech prototype for judgment search, document summarization and case tracking.</p>
-<p><a href="https://github.com/AkshitMishra1107/courtease">Repository</a></p>
+<a href="https://github.com/AkshitMishra1107/smart-temple-aws"><img src="assets/portfolio/temple.svg" alt="Smart Temple AWS — animated project thumbnail" width="420"></a>
+<p>Serverless reservation and admission system with capacity-aware group bookings, QR passes and a staff dashboard.</p>
+<p><a href="https://github.com/AkshitMishra1107/smart-temple-aws">Repository</a></p>
 </td>
 </tr>
 </table>
+
+## Other projects
+
+- **[Ecomlytics](https://github.com/AkshitMishra1107/Ecomlytics)** — Full-stack e-commerce analytics platform with MySQL, Express.js and SQL-driven reporting APIs. · [Live app](https://ecomlytics-eight.vercel.app)
+- **[FoodBridge](https://github.com/AkshitMishra1107/FoodBridge)** — Full-stack surplus food redistribution prototype with role-based workflows and explainable priority matching.
+- **[Mindful Miles](https://github.com/AkshitMishra1107/Mindful-Miles)** — 24-hour hackathon prototype for city-based wellness travel discovery and itinerary planning.
+- **[CourtEase](https://github.com/AkshitMishra1107/courtease)** — Academic legal-tech prototype for judgment search, document summarization and case tracking.
 
 ## Experience
 
