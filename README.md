@@ -49,7 +49,7 @@ Building reliable data pipelines, analytical tools and software systems for prac
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/79aa4e26d563199f9a538901b8c4e50ce4eddcb2/assets/portfolio/v8/gritfit.svg" alt="Gritfit — animated handwritten commitment journal, orange completion check and next promise" width="380"></a>
+<a href="https://github.com/AkshitMishra1107/Gritfit"><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/52ec7d7fd26697ce7a6e591ed805653725da263d/assets/portfolio/v9/gritfit.webp" alt="Gritfit — animated handwritten commitment journal, orange completion check and next promise" width="380"></a>
 <p>Recovery-first fitness commitment-tracking Android app. Users plan routines and editable workouts, record evidence with photo check-ins, review their follow-through and recover after missed sessions without treating a streak as the goal.</p>
 <p>Built optional consent-based SMS accountability, a voice coach, protected rest, contribution calendar, and an earlier FastAPI/SQLite web experience. The native release candidate is documented with test evidence; owner-handset testing remains outstanding.</p>
 <p><img src="https://raw.githubusercontent.com/AkshitMishra1107/AkshitMishra1107/d77f6a20800be908246b5ddbbb579b50174cffe7/assets/portfolio/v5/gritfit-stack.svg" alt="Android, Gradle, FastAPI, SQLite" width="299"></p>
